@@ -1,0 +1,7 @@
+yang perlu dilakukan 
+1. tunnel laravel dan ip iot
+2. link publik laravel masukan input pada base url vite_config.js dan APP_URL .env
+3. link tunnel iot input ke .env MIDTRANS_IOT_ENDPOINT
+4. link tunnel laravel /midtrans/callback masukan pada notification url midtrans
+
+note: ganti midtrans key sesuai dengan akun masing-masing
